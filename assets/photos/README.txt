@@ -1,0 +1,1 @@
+Add your personal pictures to this folder and name them memory-01.jpg, memory-02.jpg and memory-03.jpg. The gallery placeholders will be replaced automatically when the images load.
