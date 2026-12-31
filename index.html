@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17072f"><meta name="description" content="A little New Year surprise, made with love.">
+<title>Happy New Year, Arpi ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas><div class="glow g1"></div><div class="glow g2"></div><div id="confetti" aria-hidden="true"></div>
+<main class="app">
+<header><span class="brand">✦ A LITTLE SURPRISE</span><button id="motion" class="motion">✧ Motion on</button></header>
+<div class="progress"><span id="progress"></span></div><div class="counter" id="counter">01 / 08</div>
+<div class="slides">
+<section class="slide active"><p class="eyebrow">A MESSAGE FROM YOUR FAVOURITE PERSON</p><h1>Happy New Year,<br><em data-name>Arpi</em></h1><p class="sub">I wanted to be one of the first to wish you this year.</p><button class="primary" data-next>Open your little surprise <b>✦</b></button><small class="hint">A little story, just for you</small></section>
+<section class="slide"><p class="eyebrow">A NEW YEAR, A THOUSAND LITTLE WISHES</p><h2>Every wish,<br>every promise,<br><em>every dream...</em></h2><p class="sub">I hope this year is gentle with you<br>and gives you a hundred reasons to smile.</p><div class="heart">♡</div></section>
+<section class="slide"><p class="eyebrow">...AND THEY ALL LEAD BACK TO YOU</p><h2>You are my <span data-year>2027</span>.<br><em>You are my love.</em></h2><p class="sub">Walking into this new year by your side<br>is the best thing on my wish list.</p><div class="heart">♥</div></section>
+<section class="slide"><p class="eyebrow">A LITTLE PAUSE, JUST FOR YOU</p><h2>A note <em>for you.</em></h2><article class="letter"><p>Dear <b data-name>Arpi</b>,</p><p>Thank you for making the past year brighter. Your smile, your little ways, and simply having you around mean more than words can say.</p><p>In <span data-year>2027</span>, I wish for us to make more memories, laugh a little louder, and keep choosing each other through every season.</p><p>With all my heart,</p><i data-sender>Your favourite person</i></article></section>
+<section class="slide"><p class="eyebrow">THE LITTLE MOMENTS MATTER MOST</p><h2>More of these, <em>in <span data-year>2027</span>.</em></h2><p class="sub">A few moments I hope we get to collect.</p><div class="gallery">
+<figure class="polaroid"><div class="photo"><img src="assets/photos/memory-01.jpg" alt="Memory 1"><span>✧<small>Add your photo<br>memory-01.jpg</small></span></div><figcaption>our little universe ♡</figcaption></figure><figure class="polaroid"><div class="photo"><img src="assets/photos/memory-02.jpg" alt="Memory 2"><span>✧<small>Add your photo<br>memory-02.jpg</small></span></div><figcaption>our little universe ♡</figcaption></figure><figure class="polaroid"><div class="photo"><img src="assets/photos/memory-03.jpg" alt="Memory 3"><span>✧<small>Add your photo<br>memory-03.jpg</small></span></div><figcaption>our little universe ♡</figcaption></figure>
+</div><small class="hint">Add your own pictures in assets/photos</small></section>
+<section class="slide"><p class="eyebrow">A PROMISE, FROM ME TO YOU</p><h2>What I promise you<br><em>in <span data-year>2027</span>.</em></h2><button class="promise" id="promise"><b>♥</b><span id="promiseText">Holding your hand,<br>through every season.</span><small>tap for another promise ↗</small></button><p class="sub">Not just words. Little things I want to keep doing.</p></section>
+<section class="slide toast"><p class="eyebrow">A TOAST TO US</p><h2>My first toast of <span data-year>2027</span><br><em>is to you, <b data-name>Arpi</b>.</em></h2><p class="sub">And to every dream I have for us in this new year.</p><div class="glasses">🥂</div><button class="primary" id="cheers">Raise a toast ✨</button><p id="toastMessage" aria-live="polite"></p></section>
+<section class="slide"><p class="eyebrow">ONE LAST THING</p><h2>Joy in every<br><em>little thing you do.</em></h2><p class="sub">May this year bring you peace, love,<br>beautiful surprises, and everything you deserve.</p><button class="primary" id="wish">Make a little wish ✦</button><p id="wishMessage" aria-live="polite"></p><p class="signature">Always cheering for you, <span data-sender>Your favourite person</span> ♡</p><button class="replay" id="replay">↺ Start the story again</button></section>
+</div>
+<nav><button id="back" disabled>← Back</button><div id="dots" aria-label="Choose scene"></div><button id="next">Next →</button></nav>
+</main>
+</body></html>
